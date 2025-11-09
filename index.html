@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Li Kang Chiou - 專案作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: fadeInUp 0.8s ease;
+            animation-fill-mode: both;
+        }
+
+        .project-card:nth-child(1) { animation-delay: 0.1s; }
+        .project-card:nth-child(2) { animation-delay: 0.2s; }
+        .project-card:nth-child(3) { animation-delay: 0.3s; }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .project-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .project-card h2 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            color: #666;
+        }
+
+        .tag.tool { background: #e3f2fd; color: #1976d2; }
+        .tag.game { background: #fce4ec; color: #c2185b; }
+        .tag.education { background: #f3e5f5; color: #7b1fa2; }
+        .tag.desktop { background: #fff3e0; color: #e65100; }
+        .tag.web { background: #e8f5e9; color: #2e7d32; }
+
+        .project-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+            opacity: 0.8;
+            animation: fadeIn 1s ease 0.5s both;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header p {
+                font-size: 1em;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Li Kang Chiou</h1>
+            <p>創意工具 × 互動學習 × 實用分析</p>
+        </header>
+
+        <div class="projects-grid">
+            <!-- Minecraft Texture Editor -->
+            <div class="project-card">
+                <span class="project-icon">🎨</span>
+                <h2>Minecraft 貼圖大師</h2>
+                <div class="project-tags">
+                    <span class="tag tool">創作工具</span>
+                    <span class="tag desktop">桌面應用</span>
+                </div>
+                <p>專為 Minecraft 材質包創作者打造的像素藝術編輯器。支援多分頁編輯、圖像變換、精確像素選取等功能，讓材質創作更加輕鬆高效。</p>
+                <a href="https://likangchiou.github.io/minecraftTextureEditor/" class="project-link" target="_blank">
+                    前往使用 →
+                </a>
+            </div>
+
+            <!-- Map Quiz -->
+            <div class="project-card">
+                <span class="project-icon">🗺️</span>
+                <h2>世界地圖挑戰站</h2>
+                <div class="project-tags">
+                    <span class="tag game">互動遊戲</span>
+                    <span class="tag education">教育學習</span>
+                    <span class="tag web">網頁應用</span>
+                </div>
+                <p>寓教於樂的地理學習平台！提供遊戲模式挑戰你的記憶與反應，以及學習模式幫助你熟悉世界各國位置，讓地理學習變得有趣。</p>
+                <a href="https://likangchiou.github.io/map_quiz/" class="project-link" target="_blank">
+                    開始挑戰 →
+                </a>
+            </div>
+
+            <!-- Analyzer -->
+            <div class="project-card">
+                <span class="project-icon">📊</span>
+                <h2>多選題答案分析工具</h2>
+                <div class="project-tags">
+                    <span class="tag tool">分析工具</span>
+                    <span class="tag education">教育輔助</span>
+                    <span class="tag web">網頁應用</span>
+                </div>
+                <p>強大的多選題統計分析工具。可視化呈現答案分布、選項統計，並提供盲猜策略測試，幫助教師和學生深入了解題目特性。</p>
+                <a href="https://likangchiou.github.io/analyzer/" class="project-link" target="_blank">
+                    立即分析 →
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            <p>✨ 持續創作中，更多專案即將推出</p>
+            <p>&copy; 2025 Li Kang Chiou. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
